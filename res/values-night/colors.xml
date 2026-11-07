@@ -5,4 +5,6 @@
 -->
 <resources>
     <color name="divider">#40ffffff</color>
+
+    <color name="skip_text_outline">#CCFFFFFF</color>
 </resources>
